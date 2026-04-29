@@ -55,4 +55,3 @@ The model successfully improved upon the challenge baseline by providing better 
 Metric Score
 - Private Baseline Score,0.917833
 - My Final Score,0.899221
-- Log Loss (OOF),0.5058
