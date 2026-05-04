@@ -44,7 +44,7 @@ Iterations: 5000
 
 Learning Rate: 0.05
 
-Task Type: CPU (with Early Stopping at 50 rounds to prevent overfitting)
+Task Type: GPU (Google Colab Tesla T4) (with Early Stopping at 50 rounds to prevent overfitting)
 
 📊 Evaluation & Metrics
 The model is evaluated using Normalized Cross-Entropy (NCE), which measures the predictive improvement over a naive baseline.
